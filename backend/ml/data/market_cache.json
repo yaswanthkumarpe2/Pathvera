@@ -1,0 +1,37 @@
+{
+    "Full Stack Developer": {
+        "job_count": 8044,
+        "average_salary": 0,
+        "market_score": 16.09
+    },
+    "Software Engineer": {
+        "job_count": 31798,
+        "average_salary": 0,
+        "market_score": 63.6
+    },
+    "Mobile App Developer": {
+        "job_count": 1656,
+        "average_salary": 1000714.29,
+        "market_score": 3.31
+    },
+    "System Administrator": {
+        "job_count": 4755,
+        "average_salary": 0,
+        "market_score": 9.51
+    },
+    "Mechanical Engineer": {
+        "job_count": 6805,
+        "average_salary": 0,
+        "market_score": 13.61
+    },
+    "Aerospace Engineer": {
+        "job_count": 558,
+        "average_salary": 0,
+        "market_score": 1.12
+    },
+    "Backend Developer": {
+        "job_count": 7472,
+        "average_salary": 0,
+        "market_score": 14.94
+    }
+}
